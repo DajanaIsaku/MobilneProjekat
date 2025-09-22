@@ -1,0 +1,6 @@
+framework module Pods_MobilneProjekat {
+  umbrella header "Pods-MobilneProjekat-umbrella.h"
+
+  export *
+  module * { export * }
+}

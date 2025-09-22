@@ -6,13 +6,22 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1ED6AB3C93A2F73D830429F6 /* Pods_MobilneProjekat.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D0A32C42C3FC45B3DBCADFA8 /* Pods_MobilneProjekat.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		240B3F850CACCCD24E12C768 /* Pods-MobilneProjekat.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MobilneProjekat.debug.xcconfig"; path = "Target Support Files/Pods-MobilneProjekat/Pods-MobilneProjekat.debug.xcconfig"; sourceTree = "<group>"; };
+		32B19E59C5128823008E23EE /* Pods-MobilneProjekat.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MobilneProjekat.release.xcconfig"; path = "Target Support Files/Pods-MobilneProjekat/Pods-MobilneProjekat.release.xcconfig"; sourceTree = "<group>"; };
 		74166C6B2E81C0E9002177E2 /* MobilneProjekat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MobilneProjekat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D0A32C42C3FC45B3DBCADFA8 /* Pods_MobilneProjekat.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MobilneProjekat.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		74166C6D2E81C0E9002177E2 /* MobilneProjekat */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = MobilneProjekat;
 			sourceTree = "<group>";
 		};
@@ -23,17 +32,38 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1ED6AB3C93A2F73D830429F6 /* Pods_MobilneProjekat.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		0B7CE89E1B9216237F89049D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D0A32C42C3FC45B3DBCADFA8 /* Pods_MobilneProjekat.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4ABB2F42CC4DB7D233ED5B2B /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				240B3F850CACCCD24E12C768 /* Pods-MobilneProjekat.debug.xcconfig */,
+				32B19E59C5128823008E23EE /* Pods-MobilneProjekat.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		74166C622E81C0E9002177E2 = {
 			isa = PBXGroup;
 			children = (
 				74166C6D2E81C0E9002177E2 /* MobilneProjekat */,
 				74166C6C2E81C0E9002177E2 /* Products */,
+				4ABB2F42CC4DB7D233ED5B2B /* Pods */,
+				0B7CE89E1B9216237F89049D /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -52,9 +82,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 74166C762E81C0EB002177E2 /* Build configuration list for PBXNativeTarget "MobilneProjekat" */;
 			buildPhases = (
+				0DFCBBDE5D8B25A495BDB22A /* [CP] Check Pods Manifest.lock */,
 				74166C672E81C0E9002177E2 /* Sources */,
 				74166C682E81C0E9002177E2 /* Frameworks */,
 				74166C692E81C0E9002177E2 /* Resources */,
+				1D9F1C672499745CC0196427 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -64,8 +96,6 @@
 				74166C6D2E81C0E9002177E2 /* MobilneProjekat */,
 			);
 			name = MobilneProjekat;
-			packageProductDependencies = (
-			);
 			productName = MobilneProjekat;
 			productReference = 74166C6B2E81C0E9002177E2 /* MobilneProjekat.app */;
 			productType = "com.apple.product-type.application";
@@ -113,6 +143,48 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0DFCBBDE5D8B25A495BDB22A /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-MobilneProjekat-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		1D9F1C672499745CC0196427 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MobilneProjekat/Pods-MobilneProjekat-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MobilneProjekat/Pods-MobilneProjekat-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-MobilneProjekat/Pods-MobilneProjekat-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		74166C672E81C0E9002177E2 /* Sources */ = {
@@ -246,6 +318,7 @@
 		};
 		74166C772E81C0EB002177E2 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 240B3F850CACCCD24E12C768 /* Pods-MobilneProjekat.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -277,6 +350,7 @@
 		};
 		74166C782E81C0EB002177E2 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 32B19E59C5128823008E23EE /* Pods-MobilneProjekat.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
